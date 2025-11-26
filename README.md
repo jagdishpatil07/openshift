@@ -1,0 +1,1 @@
+revolutio.azurecr.io/revolutio_kubernetes/revolutio
